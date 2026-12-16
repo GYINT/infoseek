@@ -1,0 +1,62 @@
+{"ts": "2026-12-14T15:12:19", "action": "init", "detail": {"files": ["lexicon-shadow.json", "lexicon-pending.json", "lexicon-baseline.json"]}}
+{"ts": "2026-12-15T00:01:28", "action": "evaluate", "detail": {"samples": 50, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-15T00:01:39", "action": "evaluate", "detail": {"samples": 50, "verdict": "approve_pending", "delta": -30}}
+{"ts": "2026-12-15T00:01:46", "action": "evaluate", "detail": {"samples": 50, "verdict": "approve_pending", "delta": -30}}
+{"ts": "2026-12-15T02:31:33", "action": "mine", "detail": {"wrong": 31, "write": false}}
+{"ts": "2026-12-15T02:31:38", "action": "mine", "detail": {"wrong": 31, "write": false}}
+{"ts": "2026-12-15T02:32:40", "action": "mine", "detail": {"wrong": 31, "write": false}}
+{"ts": "2026-12-15T02:32:41", "action": "evaluate", "detail": {"samples": 50, "verdict": "approve_pending", "delta": -30}}
+{"ts": "2026-12-15T04:39:22", "action": "mine", "detail": {"wrong": 31, "write": false}}
+{"ts": "2026-12-15T04:40:03", "action": "evaluate", "detail": {"samples": 50, "verdict": "approve_pending", "delta": -30}}
+{"ts": "2026-12-15T04:40:05", "action": "evaluate", "detail": {"samples": 50, "verdict": "approve_pending", "delta": -26}}
+{"ts": "2026-12-15T04:40:06", "action": "evaluate", "detail": {"samples": 50, "verdict": "approve_pending", "delta": -23}}
+{"ts": "2026-12-15T12:12:57", "action": "mine", "detail": {"wrong": 31, "write": false}}
+{"ts": "2026-12-15T12:13:05", "action": "evaluate", "detail": {"samples": 50, "verdict": "approve_pending", "delta": -30}}
+{"ts": "2026-12-15T12:13:48", "action": "promote", "detail": {"word": "funding", "type": "finance", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:13:52", "action": "promote", "detail": {"word": "m&a", "type": "finance", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:13:57", "action": "promote", "detail": {"word": "sales", "type": "finance", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:02", "action": "promote", "detail": {"word": "biotech", "type": "finance", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:07", "action": "promote", "detail": {"word": "property", "type": "finance", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:12", "action": "promote", "detail": {"word": "retail", "type": "finance", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:17", "action": "promote", "detail": {"word": "regulatory", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:22", "action": "promote", "detail": {"word": "chain", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:26", "action": "promote", "detail": {"word": "complaints", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:31", "action": "promote", "detail": {"word": "customer", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:36", "action": "promote", "detail": {"word": "disruption", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:40", "action": "promote", "detail": {"word": "penalty", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:45", "action": "promote", "detail": {"word": "supply", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:50", "action": "promote", "detail": {"word": "public", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:14:55", "action": "promote", "detail": {"word": "sentiment", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:15:00", "action": "promote", "detail": {"word": "coverage", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:15:05", "action": "promote", "detail": {"word": "media", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:15:10", "action": "promote", "detail": {"word": "review", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:15:14", "action": "promote", "detail": {"word": "statement", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:15:19", "action": "promote", "detail": {"word": "tone", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:15:23", "action": "promote", "detail": {"word": "user", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:15:28", "action": "promote", "detail": {"word": "follow", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-15T12:15:33", "action": "promote", "detail": {"word": "outcome", "type": "sentiment", "raw_weight": 2.0, "gray_weight": 0.6, "previous": null}}
+{"ts": "2026-12-16T00:32:14", "action": "cron", "detail": {"dry_run": true, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:32:17", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
+{"ts": "2026-12-16T00:32:19", "action": "evaluate", "detail": {"samples": 50, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-16T00:32:20", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:32:32", "action": "evaluate", "detail": {"samples": 50, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-16T00:32:34", "action": "evaluate", "detail": {"samples": 50, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-16T00:32:48", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
+{"ts": "2026-12-16T00:32:51", "action": "evaluate", "detail": {"samples": 50, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-16T00:32:52", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:33:19", "action": "cron", "detail": {"dry_run": true, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:33:21", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
+{"ts": "2026-12-16T00:33:24", "action": "evaluate", "detail": {"samples": 2, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-16T00:33:24", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:37:44", "action": "cron", "detail": {"dry_run": true, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:37:46", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
+{"ts": "2026-12-16T00:37:48", "action": "evaluate", "detail": {"samples": 2, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-16T00:37:48", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:40:29", "action": "cron", "detail": {"dry_run": true, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:40:32", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
+{"ts": "2026-12-16T00:40:34", "action": "evaluate", "detail": {"samples": 2, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-16T00:40:34", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:46:04", "action": "cron", "detail": {"dry_run": true, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-16T00:46:06", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
+{"ts": "2026-12-16T00:46:08", "action": "evaluate", "detail": {"samples": 2, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-16T00:46:08", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}

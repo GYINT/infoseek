@@ -62,6 +62,9 @@ def stub_engines():
     p._search_jina = lambda q, m=5: [
         {'url': 'https://d.com', 'title': '测试 JINA 结果', 'snippet': ''}]
     p._search_wikipedia = lambda q, m=10: []
+    # 新引擎（AnySearch/Mwmbl）：默认 stub 为空，保持既有测试基线不变
+    p._search_anysearch = lambda q, m=10: []
+    p._search_mwmbl = lambda q, m=10: []
     # AI 引擎 stub：Exa/Tavily/智谱/秘塔/TinyFish
     p._search_exa = lambda q, m=5: [{'url': 'https://e.com', 'title': '测试 EXA 结果', 'snippet': ''}]
     p._search_tavily = lambda q, m=5: []

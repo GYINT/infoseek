@@ -1,0 +1,200 @@
+{"id": "q0001", "query": "美股财报", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0002", "query": "A股半导体公司", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0003", "query": "新能源车企", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0004", "query": "银行净息差", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0005", "query": "白酒行业", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0006", "query": "光伏组件", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0007", "query": "储能企业", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0008", "query": "医药集采", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0009", "query": "房地产销售", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0010", "query": "券商佣金", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0011", "query": "港股互联网公司", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0012", "query": "消费电子供应链", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0013", "query": "锂矿价格", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0014", "query": "保险保费", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0015", "query": "城投债", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0016", "query": "美股财报 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0017", "query": "A股半导体公司 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0018", "query": "新能源车企 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0019", "query": "银行净息差 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0020", "query": "白酒行业 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0021", "query": "光伏组件 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0022", "query": "储能企业 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0023", "query": "医药集采 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0024", "query": "房地产销售 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0025", "query": "券商佣金 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0026", "query": "港股互联网公司 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0027", "query": "消费电子供应链 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0028", "query": "锂矿价格 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0029", "query": "保险保费 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0030", "query": "城投债 最新财报 营收 利润 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0031", "query": "美股财报 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0032", "query": "A股半导体公司 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0033", "query": "新能源车企 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0034", "query": "银行净息差 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0035", "query": "白酒行业 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0036", "query": "光伏组件 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0037", "query": "储能企业 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0038", "query": "医药集采 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0039", "query": "房地产销售 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0040", "query": "券商佣金 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0041", "query": "港股互联网公司 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0042", "query": "消费电子供应链 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0043", "query": "锂矿价格 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0044", "query": "保险保费 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0045", "query": "城投债 估值 PE 对比 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0046", "query": "美股财报 股价 走势 分析 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0047", "query": "A股半导体公司 股价 走势 分析 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0048", "query": "新能源车企 股价 走势 分析 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0049", "query": "银行净息差 股价 走势 分析 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0050", "query": "白酒行业 股价 走势 分析 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0226", "query": "大模型推理成本", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0227", "query": "AI芯片算力", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0228", "query": "开源智能体框架", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0229", "query": "自动驾驶激光雷达", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0230", "query": "云计算数据中心", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0231", "query": "国产GPU生态", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0232", "query": "机器人具身智能", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0233", "query": "半导体先进制程", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0234", "query": "向量数据库", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0235", "query": "多模态模型", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0236", "query": "边缘计算", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0237", "query": "AI编程助手", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0238", "query": "算力租赁", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0239", "query": "模型蒸馏", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0240", "query": "推理加速", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0241", "query": "大模型推理成本 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0242", "query": "AI芯片算力 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0243", "query": "开源智能体框架 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0244", "query": "自动驾驶激光雷达 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0245", "query": "云计算数据中心 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0246", "query": "国产GPU生态 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0247", "query": "机器人具身智能 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0248", "query": "半导体先进制程 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0249", "query": "向量数据库 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0250", "query": "多模态模型 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0251", "query": "边缘计算 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0252", "query": "AI编程助手 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0253", "query": "算力租赁 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0254", "query": "模型蒸馏 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0255", "query": "推理加速 技术原理 对比 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0256", "query": "大模型推理成本 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0257", "query": "AI芯片算力 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0258", "query": "开源智能体框架 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0259", "query": "自动驾驶激光雷达 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0260", "query": "云计算数据中心 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0261", "query": "国产GPU生态 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0262", "query": "机器人具身智能 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0263", "query": "半导体先进制程 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0264", "query": "向量数据库 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0265", "query": "多模态模型 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0266", "query": "边缘计算 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0267", "query": "AI编程助手 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0268", "query": "算力租赁 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0269", "query": "模型蒸馏 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0270", "query": "推理加速 性能 基准 测试 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0271", "query": "大模型推理成本 落地 案例 2026 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0272", "query": "AI芯片算力 落地 案例 2026 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0273", "query": "开源智能体框架 落地 案例 2026 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0274", "query": "自动驾驶激光雷达 落地 案例 2026 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0275", "query": "云计算数据中心 落地 案例 2026 2026年", "type": "tech", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0451", "query": "品牌舆情", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0452", "query": "产品争议", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0453", "query": "监管处罚", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0454", "query": "用户口碑", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0455", "query": "公关危机", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0456", "query": "数据泄露事件", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0457", "query": "食品安全投诉", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0458", "query": "售后纠纷", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0459", "query": "股价异动评论", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0460", "query": "裁员传闻", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0461", "query": "供应链断供", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0462", "query": "广告争议", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0463", "query": "直播带货翻车", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0464", "query": "企业社会责任", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0465", "query": "召回事件", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0466", "query": "品牌舆情 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0467", "query": "产品争议 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0468", "query": "监管处罚 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0469", "query": "用户口碑 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0470", "query": "公关危机 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0471", "query": "数据泄露事件 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0472", "query": "食品安全投诉 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0473", "query": "售后纠纷 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0474", "query": "股价异动评论 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0475", "query": "裁员传闻 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0476", "query": "供应链断供 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0477", "query": "广告争议 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0478", "query": "直播带货翻车 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0479", "query": "企业社会责任 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0480", "query": "召回事件 事件 时间线 梳理 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0481", "query": "品牌舆情 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0482", "query": "产品争议 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0483", "query": "监管处罚 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0484", "query": "用户口碑 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0485", "query": "公关危机 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0486", "query": "数据泄露事件 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0487", "query": "食品安全投诉 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0488", "query": "售后纠纷 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0489", "query": "股价异动评论 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0490", "query": "裁员传闻 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0491", "query": "供应链断供 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0492", "query": "广告争议 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0493", "query": "直播带货翻车 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0494", "query": "企业社会责任 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0495", "query": "召回事件 各方 回应 汇总 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0496", "query": "品牌舆情 媒体报道 倾向 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0497", "query": "产品争议 媒体报道 倾向 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0498", "query": "监管处罚 媒体报道 倾向 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0499", "query": "用户口碑 媒体报道 倾向 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0500", "query": "公关危机 媒体报道 倾向 2026年", "type": "sentiment", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0676", "query": "个税专项扣除", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0677", "query": "公积金提取", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0678", "query": "医保报销比例", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0679", "query": "落户政策", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0680", "query": "学区划分", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0681", "query": "新能源补贴", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0682", "query": "房贷利率", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0683", "query": "护照办理", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0684", "query": "驾照换证", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0685", "query": "社保转移", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0686", "query": "签证材料", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0687", "query": "养老金计算", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0688", "query": "失业保险", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0689", "query": "公租房申请", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0690", "query": "灵活就业参保", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0691", "query": "个税专项扣除 办理 流程 材料 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0692", "query": "公积金提取 办理 流程 材料 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0693", "query": "医保报销比例 办理 流程 材料 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0694", "query": "落户政策 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0695", "query": "学区划分 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0696", "query": "新能源补贴 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0697", "query": "房贷利率 办理 流程 材料 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0698", "query": "护照办理 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0699", "query": "驾照换证 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0700", "query": "社保转移 办理 流程 材料 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0701", "query": "签证材料 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0702", "query": "养老金计算 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0703", "query": "失业保险 办理 流程 材料 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0704", "query": "公租房申请 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0705", "query": "灵活就业参保 办理 流程 材料 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0706", "query": "个税专项扣除 最新 政策 2026 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0707", "query": "公积金提取 最新 政策 2026 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0708", "query": "医保报销比例 最新 政策 2026 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0709", "query": "落户政策 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0710", "query": "学区划分 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0711", "query": "新能源补贴 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0712", "query": "房贷利率 最新 政策 2026 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0713", "query": "护照办理 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0714", "query": "驾照换证 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0715", "query": "社保转移 最新 政策 2026 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0716", "query": "签证材料 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0717", "query": "养老金计算 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0718", "query": "失业保险 最新 政策 2026 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0719", "query": "公租房申请 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0720", "query": "灵活就业参保 最新 政策 2026 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0721", "query": "个税专项扣除 常见 问题 解答 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0722", "query": "公积金提取 常见 问题 解答 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0723", "query": "医保报销比例 常见 问题 解答 2026年", "type": "finance", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测｜2026-12-09 口径校正：民生金融主题，general→finance（对齐 473 人工终审）"}
+{"id": "q0724", "query": "落户政策 常见 问题 解答 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}
+{"id": "q0725", "query": "学区划分 常见 问题 解答 2026年", "type": "general", "lang": "zh", "source": "seed", "note": "弱金标：需人工校正 type 后再用于评测"}

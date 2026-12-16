@@ -49,6 +49,9 @@ CANONICAL_EXPECTED = {
     'qcm_query',  # v1.0.1: QCM 反向协同（V8.4）
     'identity_attribution',  # v1.5.0: 身份归因（T2/G2）
     'account_forensics',  # v1.6.0 融入: 账号取证（B1）
+    'discover_engines', 'engine_candidates',  # P4 发现入口
+    'recheck_engines', 'promote_engine',
+    'approve_engine_candidates',  # P5b
 }
 names = {t['name'] for t in m.TOOLS}
 check('SN1 规范工具名集合', names == CANONICAL_EXPECTED,

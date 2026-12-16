@@ -97,5 +97,24 @@ finally:
     os.environ.pop('INFOSEEK_RELEVANCE_TOPK_FALLBACK', None)
 
 
+# P1 修复守护：被拦截/薄壳页面不得进入结果集（宁可少一条，不给假结果）
+import infoseek_pipeline as _ip2
+_orig_fetch = _ip2._fetch_one_cn_endpoint
+_orig_get = _ip2._http_get
+try:
+    _ip2._http_get = lambda u, timeout=10: '<html><title>x</title></html>'
+    _ip2._fetch_one_cn_endpoint = lambda url, name, query, render_timeout=20: (
+        {'url': url, 'title': 'Kimi AI 官网', 'snippet': '首页'}, 'static', 'thin_home')
+    r_block = _ip2._search_cn_web('公积金缴存基数什么意思', 5)
+    check('P1-拦截页不入结果集', r_block == [], f'len={len(r_block)}')
+    _ip2._fetch_one_cn_endpoint = lambda url, name, query, render_timeout=20: (
+        {'url': url, 'title': '有效结果', 'snippet': '正文'}, 'static', '')
+    r_ok = _ip2._search_cn_web('公积金缴存基数什么意思', 5)
+    check('P1-有效结果仍正常返回', len(r_ok) >= 1, f'len={len(r_ok)}')
+finally:
+    _ip2._fetch_one_cn_endpoint = _orig_fetch
+    _ip2._http_get = _orig_get
+
+
 print(f'\n=== test_p0_cn_longtail_v221: {_P} PASS / {_F} FAIL ===')
 sys.exit(1 if _F else 0)

@@ -2,7 +2,7 @@
 """Infoseek v1.0.0 工具面收敛测试（25 → 13）
 
 验证：
-  - TOOLS 暴露 18 个规范工具（11 async + research_v3 + research_stream + Key 管理 2 + QCM 协同 1 + 身份归因 1 + 账号取证 1）
+  - TOOLS 暴露 22 个规范工具（11 async + research_v3 + research_stream + Key 管理 2 + QCM 协同 1 + 身份归因 1 + 账号取证 1 + P4 发现入口 4）
   - DEPRECATED_TOOLS = 12（sync + research），含 deprecated / migrate_to 标记
   - tools/call 调用废弃名仍响应，结果附 deprecated 标记（并存期行为）
   - 未知工具返回 Tool not found
@@ -26,6 +26,9 @@ CANONICAL = {
     'qcm_query',  # v1.0.1: QCM 反向协同工具（V8.4）
     'identity_attribution',  # v1.5.0: 身份归因（T2/G2）
     'account_forensics',  # v1.6.0 融入: 账号取证（B1）
+    'discover_engines', 'engine_candidates',  # P4 发现入口
+    'recheck_engines', 'promote_engine',
+    'approve_engine_candidates',  # P5b
 }
 DEPRECATED = {
     'search_anchors', 'fetch_content', 'save_archive', 'check_dedup',
@@ -53,7 +56,7 @@ print("=" * 70)
 
 # 1. 暴露面
 names = {t['name'] for t in mcp.TOOLS}
-check("TOOLS 暴露 18 个规范工具（13 + Key 管理 2 + QCM 协同 1 + 身份归因 1 + 账号取证 1）", len(mcp.TOOLS) == 18,
+check("TOOLS 暴露 23 个规范工具（13 + Key 管理 2 + QCM 协同 1 + 身份归因 1 + 账号取证 1 + 发现入口 4 + 审批 1）", len(mcp.TOOLS) == 23,
       f"len={len(mcp.TOOLS)}")
 check("规范工具名集一致", names == CANONICAL,
       f"缺={sorted(CANONICAL - names)} 多={sorted(names - CANONICAL)}")

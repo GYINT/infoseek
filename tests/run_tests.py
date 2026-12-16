@@ -9,7 +9,7 @@ pytest 收集时会因顶层 SystemExit 崩溃（INTERNALERROR），
     python tests/run_tests.py            # 标准回归（78 套件，不含深度测试）
     python tests/run_tests.py -v         # 详细输出
     python tests/run_tests.py <子串>     # 只跑文件名含子串的套件
-    python tests/test_deep_v101.py       # 深度测试（边界/压力/模拟案例，单独运行）
+    python tests/test_deep_v101.py       # 深度测试（边界/模拟案例，已纳入标准回归）
 
 退出码：全通过 → 0；存在失败/崩溃 → 1。
 """
@@ -28,8 +28,7 @@ def main() -> int:
     filters = [a for a in sys.argv[1:] if not a.startswith('-')]
 
     files = sorted(TESTS_DIR.glob('test_*.py'))
-    # 深度测试（边界/压力/模拟案例）默认跳过，按需单独运行
-    files = [f for f in files if f.name != 'test_deep_v101.py']
+    # v2.7.23：深度测试实测 15 PASS / 耗时数秒，已纳入标准回归（原"耗时不确定"结论过时）
     if filters:
         files = [f for f in files if any(k in f.name for k in filters)]
 

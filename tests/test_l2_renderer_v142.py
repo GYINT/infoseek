@@ -60,6 +60,8 @@ class TestRenderRouting(unittest.TestCase):
             lc = get_lifecycle()
             for n in lr.RENDER_ENGINES:
                 lc.reset(f"L2-{n}")
+            # 清除全失败快速失败窗口（P1 新增，跨用例共享会误伤后续渲染断言）
+            lr._reset_fail_fast()
         except Exception:
             pass
 
