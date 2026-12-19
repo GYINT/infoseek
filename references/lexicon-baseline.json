@@ -331,6 +331,24 @@
       "low_conf_gain": 0,
       "lift": 0.0,
       "verdict": "no_gain"
+    },
+    {
+      "ts": "2026-12-18T23:30:01",
+      "samples": 2,
+      "base_errors": 0,
+      "shadow_errors": 0,
+      "low_conf_gain": 0,
+      "lift": 0.0,
+      "verdict": "no_gain"
+    },
+    {
+      "ts": "2026-12-19T22:47:27",
+      "samples": 2,
+      "base_errors": 0,
+      "shadow_errors": 0,
+      "low_conf_gain": 0,
+      "lift": 0.0,
+      "verdict": "no_gain"
     }
   ]
 }

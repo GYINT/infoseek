@@ -111,12 +111,23 @@ try:
     from freshness_cron import FreshnessCron
     # v2.4.3 PATCH: PROFILE_FILE 替换后必须 invalidate 单例缓存
     ep.reset_profile()
+    # 2026-12-18 L4-05 根治：隔离 wikidata 网络依赖（budget=0 完全跳过验证）。
+    # 该断言测的是 cron 扫描性能，不应被本机不可达的 wikidata 端点拖累。
+    _wd_was_set = 'INFOSEEK_WIKIDATA_VERIFY_MAX' in os.environ
+    _orig_wd = os.environ.get('INFOSEEK_WIKIDATA_VERIFY_MAX')
+    os.environ['INFOSEEK_WIKIDATA_VERIFY_MAX'] = '0'
     t0 = time.time()
-    cron_res = FreshnessCron().run_full_scan()
-    elapsed = time.time() - t0
-    check('L4-05 cron 100 画像 <3s',
-          elapsed < 3 and cron_res.get('profile_scanned', 0) >= 50,
-          f"elapsed={elapsed:.2f}s scanned={cron_res.get('profile_scanned')} marked={cron_res.get('profile_marked_stale')}")
+    try:
+        cron_res = FreshnessCron().run_full_scan()
+        elapsed = time.time() - t0
+        check('L4-05 cron 100 画像 <3s',
+              elapsed < 3 and cron_res.get('profile_scanned', 0) >= 50,
+              f"elapsed={elapsed:.2f}s scanned={cron_res.get('profile_scanned')} marked={cron_res.get('profile_marked_stale')}")
+    finally:
+        if _wd_was_set:
+            os.environ['INFOSEEK_WIKIDATA_VERIFY_MAX'] = _orig_wd
+        else:
+            os.environ.pop('INFOSEEK_WIKIDATA_VERIFY_MAX', None)
 finally:
     ep.EntityProfile.PROFILE_FILE = orig_file
     ep.reset_profile()  # 清理单例，避免污染后续测试

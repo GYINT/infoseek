@@ -41,12 +41,23 @@ ISOLATE_ENV = {
 # S1 4.8s / S2 59.3s / S4 90.5s（research 全链路），整链 ~170s，给 300s 超时。
 SLOW_SUITES = {
     'test_perf_v101.py': 300,
+    # 2026-12-17 遗留项 L-2：以下套件单独实测 ~300-320s（功能完整、非卡死），
+    # 原默认 120s 误判 TIMEOUT。给 360s 使其暴露真实结论，而非零输出 TIMEOUT。
+    'test_boundary_v240.py': 360,
+    'test_correctness_v240.py': 360,
+    'test_infoseek_v240.py': 360,
+    'test_stability_v240.py': 360,
+    'test_learned_prune_cron_r1a.py': 360,
 }
 
 # 已知问题套件：单列 KNOWN 归类（不计入 FAIL，也不计入绿基线），必须附归因。
 # 新增条目须写明：现象 + 根因 + 是否本次引入 + 追踪出处（ROADMAP 章节）。
 # v1.8.2 P1：test_deep_v101 性能挂点已闭合——LRU 缓存根治 S1（38→4.8s），S 段拆出
 # test_perf_v101 独立观测（阈值按优化后实测校准），功能回归 B+C 全绿，KNOWN 清空。
+# 2026-12-18 L4-05 根治后清空：freshness_cron 新增 budget=0 跳过语义，
+# test_stability_v240 的 L4-05 已注入 INFOSEEK_WIKIDATA_VERIFY_MAX=0 隔离网络，
+# 单独实测 301s→0.02s、9 PASS/0 FAIL。原 wikidata 黑洞 KNOWN 已消除。
+# 追踪出处：infoseek-testkit/L4_05_IMPLEMENTATION_REPORT.md。
 KNOWN_ISSUES = {}
 
 

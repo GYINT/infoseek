@@ -97,7 +97,7 @@ DIVERGENCE_WHITELIST = {
     "scripts/infoseek_pipeline.py": {"1.5.6"},
     "scripts/compensation.py": {"1.0.0"},
     "scripts/compensation_probe.py": {"1.0.0"},
-    "scripts/compliance_audit.py": {"2.7.23"},
+    "scripts/compliance_audit.py": {"2.8.0"},
     "scripts/hf_sample_kit.py": {"2.2.0"},
     "scripts/infoseek_zerodep_nlp.py": {"1.2.0"},
     "scripts/l2_pen_test.py": {"1.4.2"},

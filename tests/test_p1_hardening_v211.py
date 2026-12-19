@@ -11,9 +11,11 @@
 """
 import os
 import sys
+from pathlib import Path
 
 os.environ.setdefault('INFOSEEK_PLATFORM_WEBSEARCH', 'off')
-_ROOT = '/root/.skills/infoseek'
+# 相对定位：从测试文件反推仓库根，避免硬编码旧安装路径 /root/.skills/infoseek
+_ROOT = str(Path(__file__).resolve().parent.parent)
 for p in (f'{_ROOT}/scripts', f'{_ROOT}/core'):
     if p not in sys.path:
         sys.path.insert(0, p)

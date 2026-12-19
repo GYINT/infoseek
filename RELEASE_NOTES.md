@@ -1,4 +1,7 @@
-# Infoseek v2.7.23 发布说明
+# Infoseek v2.8.0 发布说明
+
+> 默认 lite 化快通道（MINOR）：`research`/`research_v3` 默认 `lite=True`，预热后延迟 15s→20–58ms（~750x），增强字段以 `skipped/lite_mode` 标记、显式 `lite=False` 逃生口保留；配套批3 全局图谱兜底（lite 下仍注册实体图，pipeline 召回邻域路保真）。另含并发守护三件套（flock+原子写+锁内重读，丢写归零）、O-1 NER 批量落盘、L4-05 根治、O-3/O-7 收口与噪音清理。详见 CHANGELOG [2.8.0]。
+
 
 > L2 骨架（PATCH，版本维持 2.7.x）：影子词典物理隔离 + holdout 误判增量门禁 + 词级回滚。默认只评估不晋级，L2-b/d/e 待运行期样本 ≥50 条后推进。详见 CHANGELOG [2.7.23]。
 

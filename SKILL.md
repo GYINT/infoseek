@@ -1,6 +1,6 @@
 ---
 name: infoseek
-version: 2.7.23
+version: 2.8.0
 description: 端到端内容智能采集与调研工作流。从行业/主题/人名/公司输入开始，自动嗅探信息源、按可信度+主题一致性+互动深度+LLM可读性四维评分门控、深度抓取（4级降级：静态/渲染/凭证/多媒体）、搜索引擎全生命周期管理（健康/配额/新鲜度自愈）、QVeris 能力路由、统一能力注册表（consent 闸控）、语义矛盾检测（共享事实槽+否定词典+极性放大）、实体识别（95+实体+多语种+别名归并+人名消歧动态注册）、召回增强（别名扩展/多样性合并/自适应门槛/跨语言别名桥接）、跨源融合分析，最终输出结构化 Markdown 报告，可选自动归档。适用：行业调研、趋势分析、竞品分析、市场研究、技术研究、内容采集、报告生成、长期知识库建设。不适用：实时新闻监控、学术文献综述、浏览器自动化爬取、即时聊天对话
 license: MIT
 ---
@@ -8,7 +8,7 @@ license: MIT
 # Infoseek
 
 > 端到端内容智能采集与调研工作流。把「信息发现 + 内容采集 + 智能融合」封装成可复用的调研流水线。
-> 当前版本 **v2.7.23**。完整变更见 `CHANGELOG.md`，路线图见 `references/ROADMAP.md`。
+> 当前版本 **v2.8.0**。完整变更见 `CHANGELOG.md`，路线图见 `references/ROADMAP.md`。
 
 ---
 
@@ -180,7 +180,7 @@ python tests/run_tests.py          # 标准聚合入口
 python tests/test_deep_v101.py     # 深度套件（不纳入标准回归）
 ```
 
-当前共 **120 个测试文件**，标准入口为 **120 标准套件**（v2.7.23 起深度测试已纳入），绿基线为 120 PASS / 0 SKIP / 0 FAIL / 0 TIMEOUT。
+当前共 **123 个测试文件**，标准入口为 **123 标准套件**（v2.7.23 起深度测试已纳入），绿基线为 123 PASS / 0 SKIP / 0 FAIL / 0 TIMEOUT。
 
 守护套件：`test_doc_state_sync_d6`（文档与版本一致性）、`test_version_single_source`（版本单源）、`test_type_router_p1` / `test_type_preflight_a3`（分类门禁）、`test_search_chain_lang_route`（语言路由）、`test_l1_lexicon_semantic`（L1）、`test_core_entity_split`（子串剥离）。
 

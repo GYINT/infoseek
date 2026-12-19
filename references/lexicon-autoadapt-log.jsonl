@@ -60,3 +60,11 @@
 {"ts": "2026-12-16T00:46:06", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
 {"ts": "2026-12-16T00:46:08", "action": "evaluate", "detail": {"samples": 2, "verdict": "no_gain", "delta": 0}}
 {"ts": "2026-12-16T00:46:08", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-18T23:30:01", "action": "cron", "detail": {"dry_run": true, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-18T23:30:01", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
+{"ts": "2026-12-18T23:30:01", "action": "evaluate", "detail": {"samples": 2, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-18T23:30:01", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-19T22:47:27", "action": "cron", "detail": {"dry_run": true, "mine_ok": true, "eval_ok": true}}
+{"ts": "2026-12-19T22:47:27", "action": "mine", "detail": {"wrong": 0, "added": 0, "write": true}}
+{"ts": "2026-12-19T22:47:27", "action": "evaluate", "detail": {"samples": 2, "verdict": "no_gain", "delta": 0}}
+{"ts": "2026-12-19T22:47:27", "action": "cron", "detail": {"dry_run": false, "mine_ok": true, "eval_ok": true}}

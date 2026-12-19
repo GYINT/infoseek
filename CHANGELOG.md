@@ -1,3 +1,15 @@
+## [2.8.0] - 2026-12-19（默认 lite 化快通道 + 并发守护三件套 + 治理收口）
+
+- **默认 lite 化（MINOR）**：`research`/`research_v3` 的 MCP handler 默认 `lite=True`（仅改 `_handle_async_research_wrapper`，stream 未动），预热后延迟 15s→20–58ms（~750x）；显式 `lite=False` 逃生口保留。5 个增强字段（wikidata_verified/traced_export/heat_ranking/entity_profiles/trajectory_top5）返回 `{'skipped':'lite_mode'}`。
+- **批3 全局图谱兜底**：lite 下重建 entity_graph + 注册全局图（仅 dot 渲染受 lite 门控），pipeline 召回邻域路保真；顺带修复 async 路径漏 import `set_global_graph` 致完整模式 NameError 被吞的既有 bug。交付 `DEFAULT_LITE_IMPLEMENTATION_REPORT.md`。
+- **并发守护三件套**：`scripts/engine_lifecycle.py` / `core/entity_tracker.py` / `core/key_manager.py` 引入 flock + 原子写 + 锁内重读，8×50 并发写丢写 87–100%→0；新增 `test_*_concurrency.py` 三个守护套件。
+- **O-1 性能优化**：`core/ner.py` 批量落盘 `record_hits_batch`，写盘 0.228s→0.019s、落盘 4→1。
+- **L4-05 根治**：`core/freshness_cron.py` wikidata budget=0 表示跳过（去掉 max(1,...)），修异步 tuple/list 语义与空结果误报；run_all KNOWN 归零。
+- **O-3/O-7 收口**：新建 `requirements-test.txt` 声明 numpy/pandas（测试依赖，不污染基础运行时）；回溯落盘 3 份报告（PROMOTE/AUDIT_SWITCH/SANDBOX_8TODO），ROADMAP 引用可解析。
+- **噪音清理**：131 个 pyc/bak 归档后永久删除，pyc 可再生、skill 不受影响。
+- **三轮评估入册**：后置图功能 / 收益与重复计算 / 架构解耦结论写入 ROADMAP §3.3（entity_enrich 暂不立项 + 触发条件）；批1 关停老式名暂缓为独立里程碑。
+- **门禁**：全量回归 122 PASS / 1 SKIP / 0 FAIL / 0 TIMEOUT / 0 KNOWN（123 套件）；D-6 29/29、版本单源 22/22。
+
 ## [2.7.23] - 2026-12-16（沙箱 8 项待办审计执行：L1 默认开启 + deep 纳入 + L2 cron + valuation 修复）
 
 - **审计先行**：8 项沙箱待办逐项审计——5 项执行、1 项观察闭环、2 项外部阻塞（引擎生态/误剔率复评依赖 key 与网络出口）。审计发现 2 项原建议与事实冲突并拦截：

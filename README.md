@@ -1,9 +1,9 @@
 # Infoseek
 
-> 端到端内容智能采集与调研工作流。**v2.7.23 发布版**。
+> 端到端内容智能采集与调研工作流。**v2.8.0 发布版**。
 
 [![Status](https://img.shields.io/badge/status-GA%20stable-brightgreen)](#)
-[![Version](https://img.shields.io/badge/version-2.7.23-blue)](#)
+[![Version](https://img.shields.io/badge/version-2.8.0-blue)](#)
 [![Tests](https://img.shields.io/badge/tests-118%20suites%20green-success)](#)
 [![MCP](https://img.shields.io/badge/MCP-23%20tools-blueviolet)](#)
 
@@ -151,7 +151,7 @@ report = research("行业主题", sources=[...], lite=True)
 
 ## 测试
 
-当前共 **120 个测试文件**，标准入口 `python tests/run_tests.py` 为 **120 标准套件**（v2.7.23 起深度测试已纳入）。
+当前共 **123 个测试文件**，标准入口 `python tests/run_tests.py` 为 **123 标准套件**（v2.7.23 起深度测试已纳入）。
 
 ```bash
 pip install jieba pypinyin       # 环境重置会丢失
@@ -171,7 +171,7 @@ python tests/test_deep_v101.py   # 深度套件（不纳入标准回归）
 scripts/            # 入口与引擎（pipeline / router / 评分 / 审计）
 core/               # 无状态核心模块
 references/         # 契约、词典、路线图、风险表
-tests/              # 120 个测试文件
+tests/              # 123 个测试文件
 dist/               # 性能基线与 profile
 infoseek-archives/  # 调研归档（按需生成）
 ```
